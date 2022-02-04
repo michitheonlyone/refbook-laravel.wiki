@@ -1,1 +1,1 @@
-Welcome to the refbook-laravel wiki!
+Please refer to the README.md
