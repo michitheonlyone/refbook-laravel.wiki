@@ -1,1 +1,1 @@
-Please refer to the README.md
+Look for the README.md
